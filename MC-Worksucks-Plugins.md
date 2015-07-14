@@ -5,17 +5,22 @@ Plugins:
 8: CraftBook 3.9-SNAPSHOT
 
 
-32: WorldEdit  present version:worldedit-bukkit-6.1.1-SNAPSHOT build:3386
-
+32: WorldEdit version: worldedit-bukkit-6.1.1-SNAPSHOT build:3386
 http://dev.bukkit.org/bukkit-plugins/worldedit/ - основная страница
 http://dev.bukkit.org/bukkit-plugins/worldedit/files/ - основные файлы
 http://builds.enginehub.org/job/worldedit - Билды !!!
 ***
 http://wiki.sk89q.com/wiki/WorldEdit/Permissions - permisson nodes 
 http://wiki.sk89q.com/wiki/WEPIF - справка по WEPIF (нативная поддержка PEX + Superperm !)
-
-33: WorldGuard 6.1
-
+***
+33: WorldGuard version: worldguard-6.1.1-SNAPSHOT build:1618
+http://dev.bukkit.org/bukkit-plugins/worldguard/  - основная страница
+http://dev.bukkit.org/bukkit-plugins/worldguard/files/ - основные файлы
+http://builds.enginehub.org/job/worldguard - Билды !!
+***
+http://wiki.sk89q.com/wiki/WorldGuard/Permissions - permisson nodes 
+http://wiki.sk89q.com/wiki/WEPIF - справка по WEPIF (нативная поддержка PEX + Superperm !)
+***
     Plugins:
         0: AdvShop 0.2.3 
         1: AutoMessage 2.5.4 
