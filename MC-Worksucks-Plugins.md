@@ -1,3 +1,20 @@
+http://forum.enginehub.org/ - sk89q форум (WorldGuard,WorldEdit,CraftBook,CommandBook)
+
+Plugins:
+
+8: CraftBook 3.9-SNAPSHOT
+
+
+32: WorldEdit  present version:worldedit-bukkit-6.1.1-SNAPSHOT build:3386
+
+http://dev.bukkit.org/bukkit-plugins/worldedit/ - основная страница
+http://dev.bukkit.org/bukkit-plugins/worldedit/files/ - основные файлы
+http://builds.enginehub.org/job/worldedit - Билды !!!
+***
+http://wiki.sk89q.com/wiki/WorldEdit/Permissions - permisson nodes 
+http://wiki.sk89q.com/wiki/WEPIF - справка по WEPIF (нативная поддержка PEX + Superperm !)
+
+33: WorldGuard 6.1
 
     Plugins:
         0: AdvShop 0.2.3 
@@ -8,7 +25,7 @@
         5: Citizens 2.0.16-SNAPSHOT (build 1244)
         6: CommandBook 2.5-SNAPSHOT.1767-
         7: CoreProtect 2.12.0
-        8: CraftBook 3.9-SNAPSHOT
+
         9: Craftconomy3 3.3-e72ac42-trv178
         10: Denizen 0.9.6-SNAPSHOT (build 263)
         11: Dynmap-CommandBook 0.50
@@ -32,13 +49,9 @@
         29: Stats 2.0.1-272
         30: Vampire 2.7.5
         31: Vault 1.5.3-b37
-        32: WorldEdit 6.1,no_git_id
-            http://dev.bukkit.org/bukkit-plugins/worldedit/ - основная страница
-            http://dev.bukkit.org/bukkit-plugins/worldedit/files/ - основные файлы
 
-http://wiki.sk89q.com/wiki/WorldEdit/Permissions - permisson nodes 
 
-        33: WorldGuard 6.1
+       
         34: dynmap 2.2-SNAPSHOT-1110
         35: dynmap-mobs 1.1.1
         36: mcMMO 1.5.03-SNAPSHOT-b52
