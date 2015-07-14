@@ -33,6 +33,11 @@
         30: Vampire 2.7.5
         31: Vault 1.5.3-b37
         32: WorldEdit 6.1,no_git_id
+            http://dev.bukkit.org/bukkit-plugins/worldedit/ - основная страница
+            http://dev.bukkit.org/bukkit-plugins/worldedit/files/ - основные файлы
+
+http://wiki.sk89q.com/wiki/WorldEdit/Permissions - permisson nodes 
+
         33: WorldGuard 6.1
         34: dynmap 2.2-SNAPSHOT-1110
         35: dynmap-mobs 1.1.1
