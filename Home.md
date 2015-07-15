@@ -1,1 +1,5 @@
-Welcome to the mc.worksucks wiki!
+## Оглавление
+
+* [[Установка]]
+* [[Плагины|MC-Worksucks-Plugins]]
+* [[FAQ]]
