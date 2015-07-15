@@ -14,16 +14,17 @@
 1. [МастХэв (обязательные плагины)](#МастХэв)
 1. [Желаемые (хорошо было бы прикрутить)](#Желаемые)
 1. [Спорные (плагины неизвестного назначения или спорной необходимости)](#Спорные )
+1. [Неотсортированные](#Неотсортированные)
 
 
 ### МастХэв 
 Минимальный необходимый список плагинов.
 
-Список: 
+**Список**: 
 
 1. CommmandBook
 1. CraftBook
-1. WorldGuard
+1. WorldEdit
 
 -------
 
@@ -48,7 +49,6 @@
     * http://builds.enginehub.org/job/craftbook - Билды.
     * http://ci.md-5.net/job/CraftBook/
     * https://www.spigotmc.org/resources/craftbook.2083/ - основная ветка на Spigot е. (Нужна рега на спиготе)
-
     * http://wiki.sk89q.com/wiki/craftbook - справка.
     * http://wiki.sk89q.com/wiki/CraftBook/Usage - справка по использованию 
     * http://wiki.sk89q.com/wiki/CraftBook/Permission_Nodes - permisson nodes 
@@ -63,7 +63,6 @@
     * http://dev.bukkit.org/bukkit-plugins/worldedit/ - основная страница
     * http://dev.bukkit.org/bukkit-plugins/worldedit/files/ - основные файлы
     * http://builds.enginehub.org/job/worldedit - Билды.
-
     * http://wiki.sk89q.com/wiki/WorldEdit - справка.
     * http://wiki.sk89q.com/wiki/WorldEdit/Permissions - permisson nodes 
     * http://wiki.sk89q.com/wiki/WEPIF - справка по WEPIF (нативная поддержка PEX + Superperm !)
@@ -76,17 +75,11 @@
 ### Спорные
 Плагины неизвестного назначения, малозначимые\малоценные плагины.
 
----
+### Неотсортированные
 
 http://forum.enginehub.org/ - sk89q форум (WorldGuard,WorldEdit,CraftBook,CommandBook)
 
 Plugins:
-
-
-----------------------------------------------------------------------------------------------------------
-
-
-----------------------------------------------------------------------------------------------------------
 
 33: **WorldGuard** version: worldguard-6.1.1-SNAPSHOT build:1618
 * http://dev.bukkit.org/bukkit-plugins/worldguard/  - основная страница
