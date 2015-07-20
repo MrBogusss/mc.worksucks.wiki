@@ -121,6 +121,9 @@ Plugins:
 
         15: EditableSign 1.2.7
         16: Factions 2.7.5
+        Flightpack
+http://dev.bukkit.org/bukkit-plugins/flightpack/
+
         17: Herochat 5.6.7-SNAPSHOT
 
         18: InventorySort 1.0.5 - берем. Можно выключать. 
